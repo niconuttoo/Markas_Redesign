@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markas Mobil | Used Cars in Tangerang</title>
+<link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#listing">Skip to cars</a>
+<div id="loader" aria-hidden="true"><span><img src="images/logo.svg" alt="Markas Mobil"></span><i></i></div>
+
+<header class="hero" id="top">
+  <button type="button" class="hero-bg vehicle-photo" data-rotate="8" data-detail="8" aria-label="Honda City RS Hatchback">
+    <img src="images/show-8.jpg" alt="" fetchpriority="high">
+  </button>
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#top"><img src="images/logo.svg" alt="Markas Mobil"></a>
+    <ul id="menu">
+      <li><a href="#top">Home</a></li>
+      <li><a href="#listing">Models</a></li>
+      <li><a href="#performance">Collection</a></li>
+      <li><a href="#about">About</a></li>
+      <li class="menu-book"><a href="#booking">Test drive</a></li>
+    </ul>
+    <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false" title="Dark mode">☾</button>
+    <a class="btn dark magnetic" href="#booking">Test drive ↗</a>
+    <button id="menu-btn" class="icon-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu">☰</button>
+  </nav>
+
+  <div class="hero-copy">
+    <p class="kicker">// Built for the next mile</p>
+    <h1><span>Made for</span> <span>an amazing</span> <span>adventure</span></h1>
+    <p class="sub">Explore used cars at our Tangerang showroom and book a test drive.</p>
+  </div>
+
+  <form id="search" class="search" aria-label="Search cars">
+    <div class="search-heading">
+      <h2 class="search-top">Find a used car</h2>
+      <input type="search" id="query" aria-label="Search by make, model or year" placeholder="Search by model or year, e.g. City Hatchback 2024" autocomplete="off">
+    </div>
+    <p id="matches" role="status" hidden></p>
+    <div class="fields">
+      <label>Make<select name="brand"><option value="">Select make</option></select></label>
+      <label>Model<select name="model" disabled><option value="">Select make first</option></select></label>
+      <label>Model year<select name="year"><option value="">Select year</option></select></label>
+      <label>Price range<select name="price">
+        <option value="">Select price</option>
+        <option value="250000000">Up to Rp 250 million</option>
+        <option value="300000000">Up to Rp 300 million</option>
+        <option value="500000000">Up to Rp 500 million</option>
+        <option value="-1">Above Rp 500 million</option>
+      </select></label>
+      <button class="round" type="submit" aria-label="Search cars">⌕</button>
+      <button class="round alt" type="reset" id="reset" aria-label="Reset filters">↺</button>
+    </div>
+  </form>
+</header>
+
+<section class="statement" id="about">
+  <h2 id="reveal" data-text="Find a used car that fits your everyday drive."></h2>
+  <p>At Markas, we believe a great automobile should do more than take you from one place to another. It should make every journey feel purposeful, connected, and unforgettable.</p>
+</section>
+
+<section class="bento">
+  <button class="b photo tall vehicle-photo" data-detail="11" data-rotate="11"><img src="images/car-11.jpg" alt=""></button>
+  <div class="b dark-card">
+    <span class="logo"><img src="images/logo.svg" alt="Markas Mobil"></span>
+    <h3>Built around the drive</h3>
+    <div class="estd"><strong>OPEN DAILY</strong><span class="globe">◍</span><strong>08:00–18:00</strong></div>
+    <p>We think a great car should do more than transport you. It should make every journey feel exceptional.</p>
+  </div>
+  <button class="b photo tall vehicle-photo" data-detail="6"><img src="images/car-6.jpg" alt=""></button>
+  <div class="b inventory-total"><strong class="count" data-to="14">0</strong><span>Used cars in our collection</span></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div><span><img src="images/honda.png" alt="Honda"></span><span><img src="images/hyundai.png" alt="Hyundai"></span><span><img src="images/kia.png" alt="Kia"></span><span><img src="images/mazda.png" alt="Mazda"></span><span><img src="images/range-rover.png" alt="Range Rover"></span><span><img src="images/subaru.png" alt="Subaru"></span><span><img src="images/suzuki.png" alt="Suzuki"></span><span><img src="images/toyota.png" alt="Toyota"></span><span><img src="images/honda.png" alt="Honda"></span><span><img src="images/hyundai.png" alt="Hyundai"></span><span><img src="images/kia.png" alt="Kia"></span><span><img src="images/mazda.png" alt="Mazda"></span><span><img src="images/range-rover.png" alt="Range Rover"></span><span><img src="images/subaru.png" alt="Subaru"></span><span><img src="images/suzuki.png" alt="Suzuki"></span><span><img src="images/toyota.png" alt="Toyota"></span></div></div>
+
+<main>
+<section class="buy-banner" aria-labelledby="buy-title">
+  <a class="buy-image" href="#listing" aria-label="Browse all used cars"></a>
+  <div class="buy-copy">
+    <h2 id="buy-title">Looking to buy a car?</h2>
+    <p>Compare used cars from our Tangerang showroom and book a test drive.</p>
+    <a class="btn white magnetic" href="#listing">Browse cars</a>
+  </div>
+</section>
+<section class="listing" id="listing" aria-labelledby="list-h">
+  <p class="kicker alt">// Browse used cars</p>
+  <div class="list-head">
+    <h2 id="list-h">Made for every kind of journey</h2>
+
+  </div>
+  <p id="count" role="status" aria-live="polite"></p>
+  <div id="grid" class="grid"></div>
+  <p id="empty" class="empty" hidden>No cars match your search. Try another brand or price range, or press Reset.</p>
+</section>
+
+<section class="next" id="performance">
+  <button class="next-bg vehicle-photo" data-detail="6" style="background-image:url(images/show-6.jpg)" data-parallax></button>
+  <div class="next-inner">
+    <h2>Explore the collection</h2>
+    <p>Compare mileage, prices and model years before you book a test drive.</p>
+    <div class="panel">
+      <div class="panel-top">
+        <div><p class="kicker alt">// Markas Mobil</p><h3>Built for the road.</h3><p class="mut">14 used cars starting at Rp 187.000.000</p><a class="btn primary magnetic" href="#listing">Discover ↗</a></div>
+        <dl class="big"><div><dt>8</dt><dd>Makes</dd></div><div><dt>2012–2024</dt><dd>Model years</dd></div></dl>
+      </div>
+      <div class="panel-cars"><button class="vehicle-photo" data-detail="8"><img src="images/car-8.jpg" alt="Honda City RS Hatchback" loading="lazy"></button><button class="vehicle-photo" data-detail="3"><img src="images/car-3.jpg" alt="Toyota Corolla Cross Hybrid" loading="lazy"></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="booking" aria-labelledby="book-h">
+  <div class="book-copy">
+    <p class="kicker alt">// Test drive</p>
+    <h2 id="book-h">Book a test drive</h2>
+    <p>Pick a car and a day. Preview your booking offline. No request will be sent.</p>
+  </div>
+  <form id="drive-form" novalidate>
+    <label>Full name<input name="name" autocomplete="name"></label>
+    <label>Email<input name="email" type="email" autocomplete="email"></label>
+    <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="08123456789"></label>
+    <label>Car<select name="car" id="car-select"><option value="">Choose a car</option></select></label>
+    <label>Preferred date<input name="date" type="date"></label>
+    <button class="btn primary magnetic" type="submit">Book test drive</button>
+    <p id="success" class="success" role="status" hidden></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <span class="logo"><img src="images/logo.svg" alt="Markas Mobil"></span>
+  <p>BEZ Auto Center, Block A57, Tangerang · Open daily 08:00 to 18:00</p>
+</footer>
+
+<dialog id="detail" aria-labelledby="d-title">
+  <button class="icon-btn close" id="d-close" aria-label="Close details">✕</button>
+  <button class="d-img vehicle-photo" id="alternate" aria-label="Show alternate vehicle photo"><img id="d-img" alt=""></button>
+  <h3 id="d-title"></h3>
+  <p id="d-price" class="price"></p>
+  <dl id="d-specs"></dl>
+  <a class="btn primary" id="d-book" href="#booking">Book test drive</a>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
