@@ -1229,3 +1229,30 @@ dl {
   .nav .logo img { width: 135px; }
   #menu { gap: 12px; }
 }
+
+/* ---- Mobile fit fixes: stop the booking form (and any flex child) from forcing the page wider than the screen ---- */
+html, body { max-width: 100%; overflow-x: clip; }
+.booking > *, .listing > *, .rent-banner, .buy-banner, .next-inner, .panel { min-width: 0; max-width: 100%; }
+#drive-form { min-width: 0; width: 100%; max-width: 100%; }
+#drive-form label { min-width: 0; }
+#drive-form input, #drive-form select, #drive-form button {
+  display: block; width: 100%; min-width: 0; max-width: 100%;
+  -webkit-appearance: none; appearance: none;
+}
+#drive-form select { background-position: right 14px center; padding-right: 36px; }
+#drive-form input[type="date"] { min-height: 48px; text-align: left; }
+@media (max-width: 720px) {
+  .booking { padding-left: 16px; padding-right: 16px; gap: 24px; }
+  #drive-form { padding: 20px; }
+  .search { padding: 18px 16px 20px; }
+  .search-heading { flex-wrap: wrap; }
+  .search-heading input[type="search"], #query { width: 100%; min-width: 0; }
+}
+
+/* ---- Mobile menu must sit above the hero text (same z-index tie, hero-copy came later in the DOM) ---- */
+.nav { z-index: 60; }
+#menu { z-index: 61; }
+@media (max-width: 720px) {
+  #menu.open { background: #050505; border: 1px solid #ffffff1f; }
+  #menu a { color: #fff; }
+}
